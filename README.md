@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31&height=220&section=header&text=Hey%20there,%20I'm%20Aditya%20👋&fontSize=42&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=AI%20/%20ML%20Engineer%20•%20Cybersecurity%20Researcher%20•%20Competitive%20Coder&descAlignY=58&descSize=20&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,21,31&height=220&section=header&text=Hey%20there,%20I'm%20Aditya%20👋&fontSize=42&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=AI%20/%20ML%20Engineer%20•%20Competitive%20Coder%20•%20Software%20Builder&descAlignY=58&descSize=20&descAlign=50" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <a href="https://leetcode.com/u/BitWiseAditya/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=false&width=650&height=50&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Cybersecurity+%26+Intrusion+Detection+%F0%9F%9B%A1%EF%B8%8F;Solving+DSA+Challenges+on+LeetCode+%F0%9F%A7%A0;Turning+Logic+into+Production+Code+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&multiline=false&width=650&height=50&lines=Building+Intelligent+AI+Systems+%F0%9F%A4%96;Solving+DSA+Challenges+on+LeetCode+%F0%9F%A7%A0;Turning+Logic+into+Production+Code+%F0%9F%9A%80;Always+Learning+%26+Innovating+%E2%9C%A8" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -43,11 +43,11 @@ name: Aditya
 handles:
   github: BitWiseAditya27
   leetcode: BitWiseAditya
-domains: [Artificial Intelligence, Cybersecurity, Competitive Programming, Full-Stack Development]
+domains: [Artificial Intelligence, Competitive Programming, Full-Stack Development]
 passions:
-  - 🛡️ Building Intrusion Detection, Anomaly Detection & Threat Analysis Systems
   - 🧠 Training Deep Learning & Predictive Machine Learning Models
   - ⚡ Solving complex algorithmic challenges & Data Structures daily
+  - 🚀 Building scalable end-to-end intelligent applications
 quote: "Code is like humor. When you have to explain it, it’s bad."
 ```
 
