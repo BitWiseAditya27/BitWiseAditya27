@@ -64,7 +64,7 @@ quote: "Code is like humor. When you have to explain it, it’s bad."
 
 #### 🧠 AI / ML & Data Science
 <p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv" alt="AI & ML"/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn" alt="AI & ML"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="40"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="40"/>
 </p>
@@ -76,7 +76,7 @@ quote: "Code is like humor. When you have to explain it, it’s bad."
 
 #### 🗄️ Databases & DevOps / Cloud
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,docker,git,github,linux,bash" alt="DevOps & DB"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,docker,git,github,bash" alt="DevOps & DB"/>
 </p>
 
 </div>
