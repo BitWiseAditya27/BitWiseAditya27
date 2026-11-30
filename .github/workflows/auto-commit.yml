@@ -1,0 +1,30 @@
+name: Daily Auto Commit
+
+on:
+  schedule:
+    # Har roz raat 12:00 AM UTC (5:30 AM IST) automatically chalega
+    - cron: '0 0 * * *'
+  workflow_dispatch: # Isse aap manually bhi "Run workflow" button daba ke test kar sakte ho
+
+jobs:
+  auto-commit:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Update daily log timestamp
+        run: |
+          mkdir -p .github
+          echo "Last active commit: $(date -u)" > .github/activity.log
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.name "BitWiseAditya27"
+          git config --local user.email "adityayadav78098@gmail.com"
+          git add .github/activity.log
+          git commit -m "chore(auto): daily streak sync $(date '+%Y-%m-%d')" || exit 0
+          git push
