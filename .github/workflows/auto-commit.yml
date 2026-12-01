@@ -2,8 +2,8 @@ name: Daily Auto Commit
 
 on:
   schedule:
-    # Har roz raat 12:00 AM UTC (5:30 AM IST) automatically chalega
-    - cron: '0 0 * * *'
+    # Har roz subah 7:53 AM IST (02:23 UTC) off-peak time par chalega taaki delay na ho
+    - cron: '23 2 * * *'
   workflow_dispatch: # Isse aap manually bhi "Run workflow" button daba ke test kar sakte ho
 
 jobs:
@@ -24,7 +24,7 @@ jobs:
       - name: Commit and push changes
         run: |
           git config --local user.name "BitWiseAditya27"
-          git config --local user.email "adityayadav78098@gmail.com"
+          git config --local user.email "adityadav875@gmail.com"
           git add .github/activity.log
           git commit -m "chore(auto): daily streak sync $(date '+%Y-%m-%d')" || exit 0
           git push
